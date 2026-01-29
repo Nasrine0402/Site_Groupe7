@@ -1,0 +1,71 @@
+#formulaire{
+    width: 500px;
+    margin: 0 auto;
+    margin-top: 3;
+
+}
+#formulaire h2 {
+    text-align: center;        
+    font-size: 24px;           
+    color: #4b8b29;            
+    margin-bottom: 50px;       
+    font-family: Arial, sans-serif;
+}
+#formulaire form{
+    width: 100%;
+    padding: 50px;
+    border: 1px solid #2d0202;
+    background: #fff;
+     box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.2), 0 5px 5px 0 rgba(0, 0, 0, 0.24);
+}
+#formulaire input{
+    width: 100%;
+    padding: 15px 12px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+#formulaire select{
+    width: 100%;
+    padding: 15px 12px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+   
+.inputs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px; /* espace entre les champs */
+}
+
+.input {
+    flex: 1 1 calc(50% - 20px); /* chaque champ prend la moitié du conteneur - gap */
+    display: flex;
+    flex-direction: column;
+}
+
+textarea {
+    flex: 1 1 100%; /* textarea prend toute la largeur */
+}
+
+input[type="submit"] {
+    /*margin-top: 30px;*/
+    width: 100%; 
+}
+#formulaire input[type=submit] {
+    background-color: #4b8b29;;
+    color: white;
+    padding: 14px 20px;
+    margin: 50px 0;
+    border: none;
+    cursor: pointer;
+}
+
+#formulaire input[type=submit]:hover {
+    background-color: white;
+    color: #4b8b29;;
+    border: 1px solid #4b8b29;;
+}
